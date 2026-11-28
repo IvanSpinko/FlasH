@@ -5,7 +5,7 @@
 # Regenerate it (same command) when requirements-api.txt or requirements.txt changes.
 annotated-doc==0.0.7
 annotated-types==0.8.0
-anthropic==2.12.0
+anthropic==2.14.0
 anyio==4.16.0
 click==8.5.1
 docstring_parser==0.18.0
@@ -20,7 +20,7 @@ networkx==3.7
 numpy==2.5.5
 onnxruntime==1.32.0
 opentelemetry-api==1.45.2
-packaging==26.3
+packaging==26.4
 protobuf==7.36.2
 psutil==7.2.2
 pydantic==2.14.4
